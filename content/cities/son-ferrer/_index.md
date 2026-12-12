@@ -1,6 +1,6 @@
 ---
 title: Son Ferrer
 url: /son-ferrer/
-latitude: 39.494
-longitude: 2.503
+latitude: 39.498
+longitude: 2.505
 ---
